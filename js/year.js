@@ -1,11 +1,7 @@
 document.addEventListener('DOMContentLoaded', function () {
-  const copyrightElement = document.querySelector('.copyright p');
+    const yearElement = document.querySelector('.copyright-year');
 
-  if (copyrightElement) {
-    copyrightElement.textContent =
-      copyrightElement.textContent.replace(
-        '{year}',
-        String(new Date().getFullYear())
-      );
-  }
+    if (yearElement) {
+        yearElement.textContent = new Date().getFullYear();
+    }
 });
